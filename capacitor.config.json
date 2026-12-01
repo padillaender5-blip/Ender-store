@@ -1,0 +1,16 @@
+{
+    "appId": "com.example.portal.app263345131496660",
+    "appName": "Ender store",
+    "webDir": "www",
+    "server": {
+        "url": "https://www.jotform.com/app/263345131496660?portalMobileExport=android",
+        "cleartext": false,
+        "allowNavigation": [
+            "www.jotform.com"
+        ]
+    },
+    "includePlugins": [
+        "@capacitor/app",
+        "@capacitor/device"
+    ]
+}
